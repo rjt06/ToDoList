@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDoList</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">
+      <span class="todo-text">ToDo List</span>
+      <ion-icon class="todo-icon" name="list-circle"></ion-icon>
+    </div>
+  </header>
+  <main>
+    <div class="todo-card container">
+      <section class="card-header">
+        <div class="todo-app">ToDo App</div>
+        <div class="keep-it-up">Keep it up</div>
+        <div class="line">
+          <div class="line-filled"></div>
+        </div>
+        <div class="count">0/0</div>
+      </section>
+      <section class="input-box">
+        <input class="input" type="text" placeholder="Write your task...">
+        <button class="add-btn"><ion-icon class="add-icon" name="add-circle"></ion-icon></button>
+      </section>
+      <!-- -------------------------------- -->
+      <section class="task-box-section">
+        <!-- Generate with javascript -->
+      </section>
+    </div>
+
+  </main>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
